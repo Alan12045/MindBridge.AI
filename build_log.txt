@@ -1,0 +1,64 @@
+﻿src/pages/Login.tsx(27,23): error TS1003: Identifier expected.
+src/pages/Login.tsx(27,140): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/pages/Login.tsx(27,141): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(32,38): error TS1003: Identifier expected.
+src/pages/Login.tsx(32,61): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/pages/Login.tsx(32,62): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(49,34): error TS1003: Identifier expected.
+src/pages/Login.tsx(49,60): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/pages/Login.tsx(49,61): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(50,18): error TS1003: Identifier expected.
+src/pages/Login.tsx(52,27): error TS1003: Identifier expected.
+src/pages/Login.tsx(52,54): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/pages/Login.tsx(52,90): error TS17002: Expected corresponding JSX closing tag for 'div.'.
+src/pages/Login.tsx(52,92): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(55,25): error TS1003: Identifier expected.
+src/pages/Login.tsx(55,123): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/pages/Login.tsx(55,124): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(63,7): error TS1005: ')' expected.
+src/pages/Login.tsx(66,12): error TS1005: ';' expected.
+src/pages/Login.tsx(66,12): error TS1435: Unknown keyword or identifier. Did you mean 'class Name'?
+src/pages/Login.tsx(66,76): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(67,14): error TS1005: ';' expected.
+src/pages/Login.tsx(67,14): error TS1435: Unknown keyword or identifier. Did you mean 'class Name'?
+src/pages/Login.tsx(67,58): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(69,16): error TS1005: ';' expected.
+src/pages/Login.tsx(70,13): error TS2657: JSX expressions must have one parent element.
+src/pages/Login.tsx(73,28): error TS1003: Identifier expected.
+src/pages/Login.tsx(73,28): error TS1005: ';' expected.
+src/pages/Login.tsx(73,85): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(74,11): error TS1128: Declaration or statement expected.
+src/pages/Login.tsx(76,11): error TS2657: JSX expressions must have one parent element.
+src/pages/Login.tsx(77,26): error TS1003: Identifier expected.
+src/pages/Login.tsx(77,67): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/pages/Login.tsx(77,82): error TS17002: Expected corresponding JSX closing tag for 'div'.
+src/pages/Login.tsx(77,85): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(78,25): error TS1003: Identifier expected.
+src/pages/Login.tsx(78,25): error TS1005: ';' expected.
+src/pages/Login.tsx(78,88): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(79,11): error TS1128: Declaration or statement expected.
+src/pages/Login.tsx(81,11): error TS2657: JSX expressions must have one parent element.
+src/pages/Login.tsx(87,16): error TS17008: JSX element 'div.' has no corresponding closing tag.
+src/pages/Login.tsx(87,20): error TS1003: Identifier expected.
+src/pages/Login.tsx(93,15): error TS17002: Expected corresponding JSX closing tag for 'form'.
+src/pages/Login.tsx(117,38): error TS1003: Identifier expected.
+src/pages/Login.tsx(117,72): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/pages/Login.tsx(117,73): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(120,11): error TS1128: Declaration or statement expected.
+src/pages/Login.tsx(122,23): error TS1003: Identifier expected.
+src/pages/Login.tsx(122,66): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(123,13): error TS1434: Unexpected keyword or identifier.
+src/pages/Login.tsx(123,38): error TS1005: ';' expected.
+src/pages/Login.tsx(123,40): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(124,16): error TS1005: ';' expected.
+src/pages/Login.tsx(124,25): error TS1005: ';' expected.
+src/pages/Login.tsx(124,25): error TS1435: Unknown keyword or identifier. Did you mean 'class Name'?
+src/pages/Login.tsx(124,89): error TS1002: Unterminated string literal.
+src/pages/Login.tsx(125,15): error TS1434: Unexpected keyword or identifier.
+src/pages/Login.tsx(125,22): error TS1434: Unexpected keyword or identifier.
+src/pages/Login.tsx(126,13): error TS1128: Declaration or statement expected.
+src/pages/Login.tsx(127,11): error TS1109: Expression expected.
+src/pages/Login.tsx(129,9): error TS1109: Expression expected.
+src/pages/Login.tsx(130,7): error TS1109: Expression expected.
+src/pages/Login.tsx(131,5): error TS1109: Expression expected.
+src/pages/Login.tsx(132,3): error TS1109: Expression expected.
